@@ -41,7 +41,7 @@ AlignConsecutiveMacros:
   AcrossComments: false 
 
 AllowShortFunctionsOnASingleLine: None     
-AllowShortIfStatementsOnASingleLine: false  
+AllowShortIfStatementsOnASingleLine: true 
 AllowShortBlocksOnASingleLine: false
 AllowShortCaseLabelsOnASingleLine: true 
 AllowShortLoopsOnASingleLine: false

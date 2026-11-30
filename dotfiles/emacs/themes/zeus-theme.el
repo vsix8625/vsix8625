@@ -54,6 +54,7 @@
    
    `(font-lock-string-face ((t (:foreground ,string-fg))))
    `(font-lock-comment-face ((t (:foreground ,comment-fg))))
+   `(font-lock-doc-face ((t (:foreground ,comment-fg))))
    `(font-lock-comment-delimiter-face ((t (:foreground ,comment-fg))))
    `(font-lock-keyword-face ((t (:foreground ,keyword-fg :weight bold))))
    `(font-lock-type-face ((t (:foreground ,type-fg :weight bold))))
